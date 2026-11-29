@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.db
+*.sqlite
+.pytest_cache/
+.coverage
+htmlcov/
+.DS_Store
+Thumbs.db
+uploads/
+backend/uploads/
+*.egg-info/
+dist/
+build/
+.idea/
+.vscode/
+node_modules/
+.pnpm-store/
+
+*.db-shm
+*.db-wal
+*.sqlite3
+gmail app.txt
